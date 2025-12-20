@@ -116,3 +116,79 @@ local Button = Tab:CreateButton({
       end
    end,
 })
+local Tab = Window:CreateTab("BloxStrike", 4483362458)
+local Button = Tab:CreateButton({
+   Name = "StellarHub",
+   Callback = function()
+      local ok, res = pcall(function()
+         local s = game:HttpGet("https://pandadevelopment.net/virtual/file/f46a7eb5a71f1048")
+         return loadstring(s)()
+      end)
+      if not ok then
+         warn("Ошибка при выполнении кнопки:", res)
+      end
+   end,
+})
+local Tab = Window:CreateTab("The Lost Front", 4483362458)
+local Button = Tab:CreateButton({
+   Name = "Sniper Hub Keyless",
+   Callback = function()
+      local ok, res = pcall(function()
+         local s = game:HttpGet("https://raw.githubusercontent.com/pubmain/sniper-bin/main/Loader.luau")
+         return loadstring(s)()
+      end)
+      if not ok then
+         warn("Ошибка при выполнении кнопки:", res)
+      end
+   end,
+})
+local Button = Tab:CreateButton({
+   Name = "Nigginality Hub",
+   Callback = function()
+      local ok, res = pcall(function()
+         local s = game:HttpGet("https://raw.githubusercontent.com/combatlegnd/combatlegnd/refs/heads/main/NH-Loader")
+         return loadstring(s)()
+      end)
+      if not ok then
+         warn("Ошибка при выполнении кнопки:", res)
+      end
+   end,
+})
+local Tab = Window:CreateTab("Defuse Division", 4483362458)
+local Button = Tab:CreateButton({
+   Name = "Homohack 'best for defuse division'",
+   Callback = function()
+      local ok, res = pcall(function()
+         local s = game:HttpGet("https://raw.githubusercontent.com/dementiaenjoyer/homohack/refs/heads/main/loader.lua")
+         return loadstring(s)()
+      end)
+      if not ok then
+         warn("Ошибка при выполнении кнопки:", res)
+      end
+   end,
+})
+local Button = Tab:CreateButton({
+   Name = "Zeferus.fun",
+   Callback = function()
+      local ok, res = pcall(function()
+         local s = game:HttpGet("https://raw.githubusercontent.com/necodehacks/RobloxScripts/refs/heads/main/defuse_divison.lua")
+         return loadstring(s)()
+      end)
+      if not ok then
+         warn("Ошибка при выполнении кнопки:", res)
+      end
+   end,
+})
+local Tab = Window:CreateTab("Decaying Winter", 4483362458)
+local Button = Tab:CreateButton({
+   Name = "Nigginality hub",
+   Callback = function()
+      local ok, res = pcall(function()
+         local s = game:HttpGet("https://raw.githubusercontent.com/necodehacks/RobloxScripts/refs/heads/main/defuse_divison.lua")
+         return loadstring(s)()
+      end)
+      if not ok then
+         warn("Ошибка при выполнении кнопки:", res)
+      end
+   end,
+})
